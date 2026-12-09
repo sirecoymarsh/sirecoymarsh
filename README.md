@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/apology.png" width="420" alt="죄송합니다" />
+</p>
+
 ### 한국어 패치 설치·실행 안내
 
 배포 중인 패치에는 필요한 번역 데이터와 구성 파일이 모두 포함되어 있습니다.
